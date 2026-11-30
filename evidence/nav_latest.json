@@ -1,0 +1,116 @@
+{
+ "schema": "peoples-index/nav-v1.0",
+ "computed_at": "2026-11-24T12:38:19.672942+00:00",
+ "basket": {
+  "name": "People's Index - Genesis Basket",
+  "week": 0,
+  "sha256": "af1d8f0ca13ec4f791a8838ab43249ee56d3f94bd934247485b906ea3c5493b6"
+ },
+ "board_source": {
+  "path": "board_latest.json",
+  "generated_at": "2026-11-24T12:35:45.494815+00:00",
+  "sha256": "41491126c429fe2e5ab8bd7d3ca457309efe81a0704cb0f0a2934cc3da2da3ba"
+ },
+ "weight_sum_check": 1.0,
+ "holdings": [
+  {
+   "symbol": "NVDAc",
+   "weight": 0.1,
+   "price_usd": 155.95342057447883,
+   "block": 61666850,
+   "basis_vs_nav_pct": -0.0426,
+   "qty_per_unit": 0.06093443,
+   "value_usd": 9.5029
+  },
+  {
+   "symbol": "GOOGLc",
+   "weight": 0.1,
+   "price_usd": 279.96353856279234,
+   "block": 61666850,
+   "basis_vs_nav_pct": -0.158,
+   "qty_per_unit": 0.03521398,
+   "value_usd": 9.8586
+  },
+  {
+   "symbol": "AMZNc",
+   "weight": 0.1,
+   "price_usd": 252.9307852494431,
+   "block": 61666850,
+   "basis_vs_nav_pct": -0.3641,
+   "qty_per_unit": 0.03893566,
+   "value_usd": 9.848
+  },
+  {
+   "symbol": "SNDKc",
+   "weight": 0.1,
+   "price_usd": 656.9475920578511,
+   "block": 61666850,
+   "basis_vs_nav_pct": 0.1017,
+   "qty_per_unit": 0.0143101,
+   "value_usd": 9.401
+  },
+  {
+   "symbol": "SPCXc",
+   "weight": 0.1,
+   "price_usd": 130.9857273919796,
+   "block": 61666850,
+   "basis_vs_nav_pct": -0.0071,
+   "qty_per_unit": 0.07446885,
+   "value_usd": 9.7544
+  },
+  {
+   "symbol": "ANTc",
+   "weight": 0.1,
+   "price_usd": 83.16673433580044,
+   "block": 61666850,
+   "basis_vs_nav_pct": 0.1647,
+   "qty_per_unit": 0.11609501,
+   "value_usd": 9.6552
+  },
+  {
+   "symbol": "MSTRc",
+   "weight": 0.1,
+   "price_usd": 81.5229914157355,
+   "block": 61666850,
+   "basis_vs_nav_pct": 0.1142,
+   "qty_per_unit": 0.12097391,
+   "value_usd": 9.8622
+  },
+  {
+   "symbol": "METAc",
+   "weight": 0.1,
+   "price_usd": 589.9103211522893,
+   "block": 61666850,
+   "basis_vs_nav_pct": 0.0924,
+   "qty_per_unit": 0.01665136,
+   "value_usd": 9.8228
+  },
+  {
+   "symbol": "AAPLc",
+   "weight": 0.1,
+   "price_usd": 348.8451952873053,
+   "block": 61666850,
+   "basis_vs_nav_pct": 0.1346,
+   "qty_per_unit": 0.02853804,
+   "value_usd": 9.9554
+  },
+  {
+   "symbol": "MUc",
+   "weight": 0.1,
+   "price_usd": 659.401724536911,
+   "block": 61666850,
+   "basis_vs_nav_pct": null,
+   "qty_per_unit": 0.01420473,
+   "value_usd": 9.3666
+  }
+ ],
+ "excluded": [],
+ "coverage_pct": 100.0,
+ "nav_unit_usd": 97.0271,
+ "level": 97.0271,
+ "change_since_genesis_pct": -2.9729,
+ "genesis": {
+  "created_at": "2026-11-24T04:32:09.945929+00:00",
+  "sha256": "907f3c89d11acda4b53375853fa44256cfa2302265e8784addb727663755a67c"
+ }
+}
