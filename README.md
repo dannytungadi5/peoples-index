@@ -1,12 +1,25 @@
-# People's Index, refreshed 24 Nov 2026
+# People's Index, Base Stocks Maxxing (Meme and Community Economies track)
 
-DRAFT entry package, no post/poll/form submission performed. Track proposal: Meme and Community Economies, distinct from P1 Programmable Stock Markets. Rules allow one submission per entrant per track, not duplicate entries in one track. Entrant identity stays the same; no claim of guaranteed eligibility.
+A read-only prototype of a community-directed tokenized-stock index on Base: ten tokenized stocks, equal weight, genesis level 100.00. No index token, no trading.
 
-Ten original holdings and genesis quantities unchanged. Original genesis level 100.00 and basket/genesis hashes preserved. Fresh prices for all ten at block 61666850 (24 Nov 12:35:45 UTC), NAV 97.0271, -2.9729%, 100% holding coverage, nine official NAV feeds. Pool discovery/liquidity/candidates are from the earlier 11:38 UTC census. No new whole-market scan claimed. Snapshot pool reads are single-endpoint; NAV/registry checks compare endpoints. Live companion requires two matching responses and retains original pool-map metadata.
+## Status (1 Dec 2026)
+- Submitted: the X post with the demo video is live, and the official submission form has been submitted. Official deadline: 12 Dec 2026 UTC (13 Dec 07:59 WITA).
+- The Week 1 community polls on X (IN and OUT, with a rules thread) are live until 1 Dec 2026 22:08 WITA. No poll result, rebalance or community traction is claimed here. Results will be published after the polls close, including low turnout.
+- Genesis was selected by liquidity, not by a community vote. X polls are not on-chain and not Sybil-resistant. Real community proof needs other real voters.
 
-Genesis was selected by liquidity, not a community vote. Voting is planned, TEMPLATE only. No votes, rebalance, community traction, index token or trading are claimed. X polls are not Sybil-resistant. Weekly seven-day poll methodology is a product choice, not a Base rule. Real community proof needs other real voters. Public demo can be posted now with this framing; poll result and honest rebalance evidence can follow after seven days, before the working 5 Dec deadline.
+## Snapshot
+- Ten original holdings and genesis quantities unchanged. Genesis level 100.00, basket and genesis hashes preserved.
+- Week 0 valuation: prices for all ten at Base block 61666850 (24 Nov 2026 12:35:45 UTC), NAV 97.0271 (-2.9729% vs genesis), 100% holding coverage, nine official NAV feeds.
+- Pool discovery, liquidity and ballot candidates come from the earlier 24 Nov 11:38 UTC census. No new whole-market scan is claimed.
+- Snapshot pool reads are single-endpoint. NAV and registry checks compare endpoints. The live page requires two matching responses.
 
-QA 10/10 PASS, independent NAV recomputation and hashes. The former check that current week-0 level must always equal 100 was corrected: only genesis notional equals 100; later prices must change the current NAV. Historic genesis data is archived separately and never overwritten.
+## Evidence in this repo
+- `evidence/peoples-index-engine-evidence.zip`: engine, baskets, outputs and the QA script. QA 10/10 PASS when run on this archive on 1 Dec 2026. To re-run: unzip, then `cd peoples-index/engine && python3 index_qa.py`. Needs Python 3 and Google Chrome or Chromium (the card is re-rendered and compared byte for byte, so another Chrome build may fail that one check). See RUN-QA.txt inside.
+- `evidence/nav_latest.json`: the NAV file (computed 24 Nov 2026 12:38 UTC) behind the card.
+- `evidence/card_genesis.png`: the share card shown on the page.
 
-https://dannytungadi5.github.io/peoples-index/
-https://dannytungadi5.github.io/peoples-index/live.html
+## Links
+- https://dannytungadi5.github.io/peoples-index/
+- https://dannytungadi5.github.io/peoples-index/live.html
+
+Informational only. Not financial advice.
