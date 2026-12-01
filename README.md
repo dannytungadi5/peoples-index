@@ -4,7 +4,7 @@ A read-only prototype of a community-directed tokenized-stock index on Base: ten
 
 ## Status (1 Dec 2026)
 - Submitted: the X post with the demo video is live, and the official submission form has been submitted. Official deadline: 12 Dec 2026 UTC (13 Dec 07:59 WITA).
-- The Week 1 community polls on X (IN and OUT, with a rules thread) are live until 1 Dec 2026 22:08 WITA. No poll result, rebalance or community traction is claimed here. Results will be published after the polls close, including low turnout.
+- Week 1 polls closed: IN 0 votes; OUT 0 votes. No rebalance under the published zero-vote rule. All ten genesis holdings and quantities remain unchanged. Zero turnout is not community consensus. Final status checked: 1 Dec 2026 22:17 WITA (14:17 UTC), both polls show 0 votes, Final results (screenshot).
 - Genesis was selected by liquidity, not by a community vote. X polls are not on-chain and not Sybil-resistant. Real community proof needs other real voters.
 
 ## Snapshot
@@ -23,3 +23,15 @@ A read-only prototype of a community-directed tokenized-stock index on Base: ten
 - https://dannytungadi5.github.io/peoples-index/live.html
 
 Informational only. Not financial advice.
+
+## Week 1 valuation scope
+The Week 0 valuation remains an archived snapshot at Base block 61666850 (24 Nov 2026 12:35:45 UTC), NAV 97.0271. It is not a Week 1 closing NAV. The live companion reprices the unchanged genesis quantities at its displayed pinned block. No new closing valuation is claimed.
+
+Poll evidence:
+- IN: https://x.com/Alexrudiatt/status/2125229955261120617
+- OUT: https://x.com/Alexrudiatt/status/2125229958884933906
+- Rules: https://x.com/Alexrudiatt/status/2125229924369973752
+
+Poll screenshot (both polls, "Final results", 0 votes each, 1 Dec 2026 22:17 WITA): `evidence/2-poll-final-2026-12-01.jpg`
+
+Last refreshed: snapshot data is Week 0 (24 Nov 2026). "No anchor" on a holding (today MUc) means it has no official NAV feed, so no NAV gap is shown; nine of ten holdings have one.
